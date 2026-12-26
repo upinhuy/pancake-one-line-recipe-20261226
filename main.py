@@ -1,17 +1,18 @@
 """One-line recipe for the perfect pancakes.
 
-Writes a single cookable sentence (198 characters) to /output/entry.txt:
-flour-to-liquid ratio 1:1, baking soda leavened by the buttermilk's acid,
-a 10-minute rest, medium pan heat, the bubble flip cue, and one memorable
-trick -- a whipped egg white folded in for a tall, cloud-soft stack.
+Writes a single cookable sentence (199 characters) to /output/entry.txt:
+flour-to-liquid ratio 1:1, baking soda leavened by the buttermilk's acid
+(added after the rest, so its lift is not spent), a 10-minute rest, medium
+pan heat, the bubble flip cue, and one memorable trick -- the same egg's
+white, whipped and folded in, for a cloud-soft stack.
 """
 
 import os
 
 ENTRY = (
-    "Whisk 1 cup flour, 1 cup buttermilk (1:1), 1 egg and 1 tsp baking soda, "
-    "rest 10 minutes, fold in a whipped egg white, fry on medium heat and "
-    "flip when bubbles hold open for a tall, cloud-soft stack."
+    "Whisk 1 cup flour, 1 cup buttermilk (1:1) and 1 egg yolk, "
+    "rest 10 minutes, fold in its whipped white with 1 tsp baking soda, "
+    "fry on medium heat and flip when bubbles hold open for a cloud-soft stack."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
